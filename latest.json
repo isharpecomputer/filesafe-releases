@@ -1,8 +1,8 @@
 {
-  "version": "0.6.0",
-  "installerUrl": "https://github.com/isharpecomputer/filesafe-releases/releases/download/v0.6.0/FileSafe-Setup-0.6.0.exe",
-  "sha256": "75B741069C33A0055EEB2E5E3D5CEA7AEB01D4D36EEC6FCE78911E8CFC014EE1",
-  "sizeBytes": 56521562,
-  "releasedUtc": "2026-10-31T15:09:08Z",
-  "notes": "Each computer can keep its own backup, or share one of your other computers\u0027 backups. Settings can copy another computer\u0027s backup to this one."
+  "version": "0.6.1",
+  "installerUrl": "https://github.com/isharpecomputer/filesafe-releases/releases/download/v0.6.1/FileSafe-Setup-0.6.1.exe",
+  "sha256": "B35606BF682149267B578A923AB6B913D6A8A460B8EE6F4983BCD4C1B990DEB4",
+  "sizeBytes": 56567704,
+  "releasedUtc": "2027-01-01T16:44:55Z",
+  "notes": "FileSafe is now signed by iSharpe Computer Solutions, so Windows can tell it is genuine."
 }
