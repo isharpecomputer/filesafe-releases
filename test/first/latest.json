@@ -1,0 +1,8 @@
+{
+  "version": "0.6.2",
+  "installerUrl": "https://github.com/isharpecomputer/filesafe-releases/releases/download/v0.6.2/FileSafe-Setup-0.6.2.exe",
+  "sha256": "B6A6ED6F9171ACB218A4760705869FD69EA620D1E1F8D93C581EA354E1E10B80",
+  "sizeBytes": 56559976,
+  "releasedUtc": "2027-01-02T13:54:31Z",
+  "notes": "Test version: iSharpe\u0027s own computers get new versions before customers."
+}
